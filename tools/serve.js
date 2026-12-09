@@ -1,5 +1,7 @@
 // Minimal static file server for local testing (ES modules need http://, not file://).
 //   node tools/serve.js [port]
+// The page is also served under /scpcbmap, without a redirect for the missing trailing
+// slash, the way wyatt.gg/scpcbmap serves it.
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -21,7 +23,7 @@ const blocked = ['upstream', 'saves', 'node_modules', '.git'];
 http
   .createServer((req, res) => {
     const url = new URL(req.url, 'http://localhost');
-    let rel = decodeURIComponent(url.pathname).replace(/^\/+/, '');
+    let rel = decodeURIComponent(url.pathname).replace(/^\/+/, '').replace(/^scpcbmap(\/|$)/, '');
     if (rel === '') rel = 'index.html';
     const file = path.resolve(root, rel);
     const top = path.relative(root, file).split(path.sep)[0];

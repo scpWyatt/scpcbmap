@@ -1,8 +1,9 @@
 {
-  "name": "scpcb-ue-seed-map",
+  "name": "scpcbmap",
   "version": "0.2.0",
   "description": "Seed map viewer for SCP: Containment Breach Ultimate Edition Reborn v2.2 Beta",
   "private": true,
+  "repository": "github:scpWyatt/scpcbmap",
   "type": "module",
   "license": "CC-BY-SA-3.0",
   "scripts": {

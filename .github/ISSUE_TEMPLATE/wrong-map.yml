@@ -1,0 +1,42 @@
+name: Map doesn't match my game
+description: The page showed a different room, rotation, item, White Key spot or SCP-106 timer than the game.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for checking! The page only supports **Ultimate Edition Reborn v2.2 Beta**. Other versions build different maps.
+
+        The most useful thing you can attach is a save made right after the game starts: it records every room, door and item, so the difference can be checked exactly.
+  - type: input
+    id: link
+    attributes:
+      label: Link to the map
+      description: Generate the seed on the page, then copy the address from your browser. It includes the seed and the settings.
+      placeholder: https://wyatt.gg/scpcbmap/#seed=...
+    validations:
+      required: true
+  - type: textarea
+    id: difference
+    attributes:
+      label: What's different
+      description: Which room (its name or where it is on the map) and what the game had there instead.
+    validations:
+      required: true
+  - type: textarea
+    id: settings
+    attributes:
+      label: Your game settings and profile
+      description: These change the map, so please check they match the page's Game settings.
+      value: |
+        Difficulty:
+        Intro on or off:
+        Debug Mode on or off:
+        Unlocked (Keter achievement, Apollyon achievement, S-NAV Ultimate, E-Reader Ultimate):
+    validations:
+      required: true
+  - type: textarea
+    id: save
+    attributes:
+      label: Save file (optional, but it helps most)
+      description: Start a new game with the seed, save straight away, then zip the save's folder (`Saves\<save name>` in the game's folder) and drag the zip here.

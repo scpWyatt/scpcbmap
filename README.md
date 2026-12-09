@@ -10,6 +10,17 @@ Static files only, all logic runs in the browser, works on a phone.
 `6970faf`). Other versions, including later commits on the way to v2.3, generate different
 maps.
 
+**Use it at <https://wyatt.gg/scpcbmap>** (the same page is also at
+<https://scpwyatt.github.io/scpcbmap/>).
+
+## Found a map that doesn't match?
+
+Please [open an issue](https://github.com/scpWyatt/scpcbmap/issues/new?template=wrong-map.yml)
+with the page's address after generating the seed; it includes the seed and the settings.
+If you can, attach a save made right after starting a new game with that seed (zip the
+`Saves\<save name>` folder in the game's folder). A save records every room, door and item,
+so the difference can be checked exactly, and it can become a test case.
+
 ## How it works
 
 The page doesn't re-implement the map generator by hand. `tools/build-game.js` translates the
@@ -121,7 +132,13 @@ Things that matter for exact results, found while porting:
 ## Running it
 
 ES modules and workers need HTTP: `node tools/serve.js 8080`, then <http://localhost:8080/>.
-Any static host works.
+The server also answers at <http://localhost:8080/scpcbmap>, without a trailing slash, the
+way wyatt.gg serves the page. Any static host works.
+
+Every push runs the tests on GitHub Actions (`.github/workflows/pages.yml`), and pushes to
+`main` publish the page to GitHub Pages. To run your own copy from a fork, enable Actions on
+the fork's Actions tab and set Settings → Pages → Source to "GitHub Actions". wyatt.gg shows
+the GitHub Pages copy at `/scpcbmap` through a rewrite in its Next.js config.
 
 | Command | What |
 |---|---|

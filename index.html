@@ -2,6 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <script>
+    // Served at wyatt.gg/scpcbmap, which has no trailing slash: add it before the browser
+    // resolves the relative paths below, or they would point at the site root.
+    if (!/(\/|\.html?)$/.test(location.pathname)) history.replaceState(null, '', location.pathname + '/' + location.search + location.hash);
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0b0c0b">
@@ -173,7 +178,8 @@
   <footer class="colophon">
     <div class="wrap colophon-inner">
       <p>Ported from the game's BlitzBasic source, <a href="https://github.com/Jabka666/scpcb-ue-my/tree/v2.2_Beta">Jabka666/scpcb-ue-my at v2.2_Beta</a>. Layout cross-checked against <a href="https://github.com/NTF307/seed">NTF307/seed</a>. Idea from <a href="https://sooslick.art/scpcbmap/">sooslick's map viewer</a> for the original game.</p>
-      <p>SCP: Containment Breach and Ultimate Edition Reborn are licensed under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, and so is this page. Based on the SCP Foundation. Full credits in the <a href="README.md">README</a>.</p>
+      <p>SCP: Containment Breach and Ultimate Edition Reborn are licensed under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, and so is this page. Based on the SCP Foundation. Full credits in the <a href="https://github.com/scpWyatt/scpcbmap#attribution-and-license">README</a>.</p>
+      <p>Source code and feedback: <a href="https://github.com/scpWyatt/scpcbmap">github.com/scpWyatt/scpcbmap</a>. If a map doesn't match your game, <a href="https://github.com/scpWyatt/scpcbmap/issues/new?template=wrong-map.yml">report it</a>; a save file from the start of that seed helps most.</p>
     </div>
   </footer>
 </body>
