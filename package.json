@@ -10,7 +10,7 @@
     "build": "node tools/gen-data.js && node tools/extract-rmesh.js && node tools/extract-forest.js && node tools/extract-floorplans.js && node tools/build-game.js",
     "gen-data": "node tools/gen-data.js",
     "build-game": "node tools/build-game.js",
-    "test": "node --test test/",
+    "test": "node --test test/layout.test.js test/oracles.test.js test/sim.test.js",
     "parse-save": "node tools/parse-save.js",
     "serve": "node tools/serve.js"
   }
