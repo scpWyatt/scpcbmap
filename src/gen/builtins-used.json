@@ -1,0 +1,2096 @@
+[
+ {
+  "name": "addtriangle",
+  "ret": "%",
+  "params": [
+   "%surface",
+   "%v0",
+   "%v1",
+   "%v2"
+  ]
+ },
+ {
+  "name": "addvertex",
+  "ret": "%",
+  "params": [
+   "%surface",
+   "#x",
+   "#y",
+   "#z",
+   "#u=0",
+   "#v=0",
+   "#w=1"
+  ]
+ },
+ {
+  "name": "ambientlight",
+  "ret": "",
+  "params": [
+   "#red",
+   "#green",
+   "#blue"
+  ]
+ },
+ {
+  "name": "animlength",
+  "ret": "%",
+  "params": [
+   "%entity"
+  ]
+ },
+ {
+  "name": "apptitle",
+  "ret": "",
+  "params": [
+   "$title",
+   "$close_prompt=\\"
+  ]
+ },
+ {
+  "name": "asc",
+  "ret": "%",
+  "params": [
+   "$string"
+  ]
+ },
+ {
+  "name": "atan",
+  "ret": "#",
+  "params": [
+   "#float"
+  ]
+ },
+ {
+  "name": "backbuffer",
+  "ret": "%",
+  "params": []
+ },
+ {
+  "name": "bankpointer",
+  "unknown": true
+ },
+ {
+  "name": "bass_channelisactive",
+  "ret": "%",
+  "params": [
+   "%Handle"
+  ]
+ },
+ {
+  "name": "bass_channelsetattribute",
+  "ret": "%",
+  "params": [
+   "%Handle",
+   "%attrib",
+   "#value"
+  ]
+ },
+ {
+  "name": "bass_channelstart",
+  "ret": "%",
+  "params": [
+   "%Handle"
+  ]
+ },
+ {
+  "name": "bass_channelstop",
+  "ret": "%",
+  "params": [
+   "%Handle"
+  ]
+ },
+ {
+  "name": "bass_getinfo",
+  "ret": "%",
+  "params": [
+   "*info"
+  ]
+ },
+ {
+  "name": "bass_pluginload",
+  "ret": "%",
+  "params": [
+   "$file",
+   "%flags"
+  ]
+ },
+ {
+  "name": "bass_samplefree",
+  "ret": "%",
+  "params": [
+   "%Handle"
+  ]
+ },
+ {
+  "name": "bass_samplegetchannel",
+  "ret": "%",
+  "params": [
+   "%Handle",
+   "%flags"
+  ]
+ },
+ {
+  "name": "bass_samplegetinfo",
+  "ret": "%",
+  "params": [
+   "%Handle",
+   "*info"
+  ]
+ },
+ {
+  "name": "bass_sampleload",
+  "ret": "%",
+  "params": [
+   "%mem",
+   "$file",
+   "%offsetlow",
+   "%offsethigh",
+   "%length",
+   "%max",
+   "%flags"
+  ]
+ },
+ {
+  "name": "bass_samplesetinfo",
+  "ret": "%",
+  "params": [
+   "%Handle",
+   "*info"
+  ]
+ },
+ {
+  "name": "bass_setconfig",
+  "ret": "",
+  "params": [
+   "%config",
+   "%value"
+  ]
+ },
+ {
+  "name": "bass_streamcreatefile",
+  "ret": "%",
+  "params": [
+   "%mem",
+   "$file",
+   "%offsetlow",
+   "%offsethigh",
+   "%lengthlow",
+   "%lengthhigh",
+   "%flags"
+  ]
+ },
+ {
+  "name": "batching",
+  "unknown": true
+ },
+ {
+  "name": "brusheffect",
+  "unknown": true
+ },
+ {
+  "name": "brushmaterial",
+  "unknown": true
+ },
+ {
+  "name": "brushshininess",
+  "ret": "",
+  "params": [
+   "%brush",
+   "#shininess"
+  ]
+ },
+ {
+  "name": "brushtexture",
+  "ret": "",
+  "params": [
+   "%brush",
+   "%texture",
+   "%frame=0",
+   "%index=0"
+  ]
+ },
+ {
+  "name": "cameraclscolor",
+  "ret": "",
+  "params": [
+   "%camera",
+   "#red",
+   "#green",
+   "#blue"
+  ]
+ },
+ {
+  "name": "camerafogcolor",
+  "ret": "",
+  "params": [
+   "%camera",
+   "#red",
+   "#green",
+   "#blue"
+  ]
+ },
+ {
+  "name": "camerafogmode",
+  "ret": "",
+  "params": [
+   "%camera",
+   "%mode"
+  ]
+ },
+ {
+  "name": "camerafogrange",
+  "ret": "",
+  "params": [
+   "%camera",
+   "#near",
+   "#far"
+  ]
+ },
+ {
+  "name": "camerarange",
+  "ret": "",
+  "params": [
+   "%camera",
+   "#near",
+   "#far"
+  ]
+ },
+ {
+  "name": "camerareversez",
+  "unknown": true
+ },
+ {
+  "name": "cameraviewport",
+  "ret": "",
+  "params": [
+   "%camera",
+   "%x",
+   "%y",
+   "%width",
+   "%height"
+  ]
+ },
+ {
+  "name": "camerazoom",
+  "ret": "",
+  "params": [
+   "%camera",
+   "#zoom"
+  ]
+ },
+ {
+  "name": "ceil",
+  "ret": "#",
+  "params": [
+   "#float"
+  ]
+ },
+ {
+  "name": "chr",
+  "ret": "$",
+  "params": [
+   "%ascii"
+  ]
+ },
+ {
+  "name": "clamp",
+  "ret": "#",
+  "params": [
+   "#v",
+   "#lo",
+   "#hi"
+  ]
+ },
+ {
+  "name": "clearunusedtextures",
+  "unknown": true
+ },
+ {
+  "name": "closedir",
+  "ret": "",
+  "params": [
+   "%dir"
+  ]
+ },
+ {
+  "name": "closefile",
+  "ret": "",
+  "params": [
+   "%file_stream"
+  ]
+ },
+ {
+  "name": "cls",
+  "ret": "",
+  "params": []
+ },
+ {
+  "name": "clscolor",
+  "ret": "",
+  "params": [
+   "%red",
+   "%green",
+   "%blue"
+  ]
+ },
+ {
+  "name": "collisions",
+  "ret": "",
+  "params": [
+   "%source_type",
+   "%destination_type",
+   "%method",
+   "%response"
+  ]
+ },
+ {
+  "name": "color",
+  "ret": "",
+  "params": [
+   "%red",
+   "%green",
+   "%blue"
+  ]
+ },
+ {
+  "name": "colorred",
+  "ret": "%",
+  "params": []
+ },
+ {
+  "name": "converttoutf8",
+  "ret": "$",
+  "params": [
+   "$str"
+  ]
+ },
+ {
+  "name": "copyentity",
+  "ret": "%",
+  "params": [
+   "%entity",
+   "%parent=0"
+  ]
+ },
+ {
+  "name": "copymesh",
+  "ret": "%",
+  "params": [
+   "%mesh",
+   "%parent=0"
+  ]
+ },
+ {
+  "name": "copyrectstretch",
+  "ret": "",
+  "params": [
+   "%source_x",
+   "%source_y",
+   "%width",
+   "%height",
+   "%dest_x",
+   "%dest_y",
+   "%dest_w",
+   "%dest_h",
+   "%src_buffer=0",
+   "%dest_buffer=0"
+  ]
+ },
+ {
+  "name": "cos",
+  "ret": "#",
+  "params": [
+   "#degrees"
+  ]
+ },
+ {
+  "name": "countchildren",
+  "ret": "%",
+  "params": [
+   "%entity"
+  ]
+ },
+ {
+  "name": "countgfxdrivers",
+  "ret": "%",
+  "params": []
+ },
+ {
+  "name": "countsurfaces",
+  "ret": "%",
+  "params": [
+   "%mesh"
+  ]
+ },
+ {
+  "name": "countvertices",
+  "ret": "%",
+  "params": [
+   "%surface"
+  ]
+ },
+ {
+  "name": "createbank",
+  "ret": "%",
+  "params": [
+   "%size=0"
+  ]
+ },
+ {
+  "name": "createcamera",
+  "ret": "%",
+  "params": [
+   "%parent=0"
+  ]
+ },
+ {
+  "name": "createcube",
+  "ret": "%",
+  "params": [
+   "%parent=0"
+  ]
+ },
+ {
+  "name": "createdir",
+  "ret": "",
+  "params": [
+   "$dir"
+  ]
+ },
+ {
+  "name": "createmesh",
+  "ret": "%",
+  "params": [
+   "%parent=0"
+  ]
+ },
+ {
+  "name": "createpivot",
+  "ret": "%",
+  "params": [
+   "%parent=0"
+  ]
+ },
+ {
+  "name": "creates2imap",
+  "ret": "%",
+  "params": []
+ },
+ {
+  "name": "createsprite",
+  "ret": "%",
+  "params": [
+   "%parent=0"
+  ]
+ },
+ {
+  "name": "createsurface",
+  "ret": "%",
+  "params": [
+   "%mesh",
+   "%brush=0"
+  ]
+ },
+ {
+  "name": "createtexture",
+  "ret": "%",
+  "params": [
+   "%width",
+   "%height",
+   "%flags=0",
+   "%frames=1"
+  ]
+ },
+ {
+  "name": "currentdate",
+  "ret": "$",
+  "params": []
+ },
+ {
+  "name": "deletedir",
+  "ret": "",
+  "params": [
+   "$dir"
+  ]
+ },
+ {
+  "name": "deletefile",
+  "ret": "",
+  "params": [
+   "$file"
+  ]
+ },
+ {
+  "name": "desktopheight",
+  "ret": "%",
+  "params": []
+ },
+ {
+  "name": "desktopwidth",
+  "ret": "%",
+  "params": []
+ },
+ {
+  "name": "drawimage",
+  "ret": "",
+  "params": [
+   "%image",
+   "%x",
+   "%y",
+   "%frame=0"
+  ]
+ },
+ {
+  "name": "effectfloat",
+  "unknown": true
+ },
+ {
+  "name": "effectmatrix",
+  "unknown": true
+ },
+ {
+  "name": "effecttexture",
+  "unknown": true
+ },
+ {
+  "name": "entityalpha",
+  "ret": "",
+  "params": [
+   "%entity",
+   "#alpha"
+  ]
+ },
+ {
+  "name": "entityangulardamping",
+  "unknown": true
+ },
+ {
+  "name": "entityangularfactor",
+  "unknown": true
+ },
+ {
+  "name": "entityautofade",
+  "ret": "",
+  "params": [
+   "%entity",
+   "#near",
+   "#far"
+  ]
+ },
+ {
+  "name": "entityblend",
+  "ret": "",
+  "params": [
+   "%entity",
+   "%blend"
+  ]
+ },
+ {
+  "name": "entitybox",
+  "ret": "",
+  "params": [
+   "%entity",
+   "#x",
+   "#y",
+   "#z",
+   "#width",
+   "#height",
+   "#depth"
+  ]
+ },
+ {
+  "name": "entitycenter",
+  "unknown": true
+ },
+ {
+  "name": "entityclass",
+  "ret": "$",
+  "params": [
+   "%entity"
+  ]
+ },
+ {
+  "name": "entitycolor",
+  "ret": "",
+  "params": [
+   "%entity",
+   "#red",
+   "#green",
+   "#blue"
+  ]
+ },
+ {
+  "name": "entitydestructor",
+  "unknown": true
+ },
+ {
+  "name": "entitydistance",
+  "ret": "#",
+  "params": [
+   "%source_entity",
+   "%destination_entity"
+  ]
+ },
+ {
+  "name": "entitydistancesquared",
+  "ret": "#",
+  "params": [
+   "%source_entity",
+   "%destination_entity"
+  ]
+ },
+ {
+  "name": "entityfriction",
+  "unknown": true
+ },
+ {
+  "name": "entityfx",
+  "ret": "",
+  "params": [
+   "%entity",
+   "%fx"
+  ]
+ },
+ {
+  "name": "entitygravity",
+  "unknown": true
+ },
+ {
+  "name": "entityinstance",
+  "unknown": true
+ },
+ {
+  "name": "entitylineardamping",
+  "unknown": true
+ },
+ {
+  "name": "entitymass",
+  "unknown": true
+ },
+ {
+  "name": "entityorder",
+  "ret": "",
+  "params": [
+   "%entity",
+   "%order"
+  ]
+ },
+ {
+  "name": "entityparent",
+  "ret": "",
+  "params": [
+   "%entity",
+   "%parent",
+   "%global=1"
+  ]
+ },
+ {
+  "name": "entityphysics",
+  "unknown": true
+ },
+ {
+  "name": "entitypick",
+  "ret": "%",
+  "params": [
+   "%entity",
+   "#range"
+  ]
+ },
+ {
+  "name": "entitypickmode",
+  "ret": "",
+  "params": [
+   "%entity",
+   "%pick_geometry",
+   "%obscurer=1"
+  ]
+ },
+ {
+  "name": "entitypitch",
+  "ret": "#",
+  "params": [
+   "%entity",
+   "%global=0"
+  ]
+ },
+ {
+  "name": "entityradius",
+  "ret": "",
+  "params": [
+   "%entity",
+   "#x_radius",
+   "#y_radius=0"
+  ]
+ },
+ {
+  "name": "entityrestitution",
+  "unknown": true
+ },
+ {
+  "name": "entityscalex",
+  "ret": "#",
+  "params": [
+   "%entity",
+   "%global=0"
+  ]
+ },
+ {
+  "name": "entityscaley",
+  "ret": "#",
+  "params": [
+   "%entity",
+   "%global=0"
+  ]
+ },
+ {
+  "name": "entityscalez",
+  "ret": "#",
+  "params": [
+   "%entity",
+   "%global=0"
+  ]
+ },
+ {
+  "name": "entityshininess",
+  "ret": "",
+  "params": [
+   "%entity",
+   "#shininess"
+  ]
+ },
+ {
+  "name": "entitysleep",
+  "unknown": true
+ },
+ {
+  "name": "entitytexture",
+  "ret": "",
+  "params": [
+   "%entity",
+   "%texture",
+   "%frame=0",
+   "%index=0"
+  ]
+ },
+ {
+  "name": "entitytype",
+  "ret": "",
+  "params": [
+   "%entity",
+   "%collision_type",
+   "%recursive=0"
+  ]
+ },
+ {
+  "name": "entityvisible",
+  "ret": "%",
+  "params": [
+   "%src_entity",
+   "%dest_entity"
+  ]
+ },
+ {
+  "name": "entityx",
+  "ret": "#",
+  "params": [
+   "%entity",
+   "%global=0"
+  ]
+ },
+ {
+  "name": "entityy",
+  "ret": "#",
+  "params": [
+   "%entity",
+   "%global=0"
+  ]
+ },
+ {
+  "name": "entityyaw",
+  "ret": "#",
+  "params": [
+   "%entity",
+   "%global=0"
+  ]
+ },
+ {
+  "name": "entityz",
+  "ret": "#",
+  "params": [
+   "%entity",
+   "%global=0"
+  ]
+ },
+ {
+  "name": "eof",
+  "ret": "%",
+  "params": [
+   "%stream"
+  ]
+ },
+ {
+  "name": "extractanimseq",
+  "ret": "%",
+  "params": [
+   "%entity",
+   "%first_frame",
+   "%last_frame",
+   "%anim_seq=0"
+  ]
+ },
+ {
+  "name": "fi_getfiffromfilename",
+  "ret": "%",
+  "params": [
+   "$File"
+  ]
+ },
+ {
+  "name": "fi_load",
+  "ret": "%",
+  "params": [
+   "%ImageType",
+   "$File",
+   "%Mode"
+  ]
+ },
+ {
+  "name": "fi_rescale",
+  "ret": "%",
+  "params": [
+   "%FIBITMAP",
+   "%Width",
+   "%Height",
+   "%Filter"
+  ]
+ },
+ {
+  "name": "fi_save",
+  "ret": "%",
+  "params": [
+   "%ImapeType",
+   "%FIBITMAP",
+   "$File",
+   "%Flags"
+  ]
+ },
+ {
+  "name": "fi_unload",
+  "ret": "%",
+  "params": [
+   "%FIBITMAP"
+  ]
+ },
+ {
+  "name": "fileextension",
+  "ret": "$",
+  "params": [
+   "$file"
+  ]
+ },
+ {
+  "name": "filesize",
+  "ret": "%",
+  "params": [
+   "$file"
+  ]
+ },
+ {
+  "name": "filetype",
+  "ret": "%",
+  "params": [
+   "$file"
+  ]
+ },
+ {
+  "name": "findchild",
+  "ret": "%",
+  "params": [
+   "%entity",
+   "$name"
+  ]
+ },
+ {
+  "name": "flip",
+  "ret": "",
+  "params": [
+   "%vwait=1"
+  ]
+ },
+ {
+  "name": "floor",
+  "ret": "#",
+  "params": [
+   "#float"
+  ]
+ },
+ {
+  "name": "flushkeys",
+  "ret": "",
+  "params": []
+ },
+ {
+  "name": "flushmouse",
+  "ret": "",
+  "params": []
+ },
+ {
+  "name": "fontheight",
+  "ret": "%",
+  "params": []
+ },
+ {
+  "name": "freebank",
+  "ret": "",
+  "params": [
+   "%bank"
+  ]
+ },
+ {
+  "name": "freebrush",
+  "ret": "",
+  "params": [
+   "%brush"
+  ]
+ },
+ {
+  "name": "freeentity",
+  "ret": "",
+  "params": [
+   "%entity"
+  ]
+ },
+ {
+  "name": "freefont",
+  "ret": "",
+  "params": [
+   "%font"
+  ]
+ },
+ {
+  "name": "freeimage",
+  "ret": "",
+  "params": [
+   "%image"
+  ]
+ },
+ {
+  "name": "freetexture",
+  "ret": "",
+  "params": [
+   "%texture"
+  ]
+ },
+ {
+  "name": "getbrushblend",
+  "unknown": true
+ },
+ {
+  "name": "getbrushtexture",
+  "ret": "%",
+  "params": [
+   "%brush",
+   "%index=0"
+  ]
+ },
+ {
+  "name": "getchild",
+  "ret": "%",
+  "params": [
+   "%entity",
+   "%index"
+  ]
+ },
+ {
+  "name": "getcolor",
+  "ret": "",
+  "params": [
+   "%x",
+   "%y"
+  ]
+ },
+ {
+  "name": "geteffecterror",
+  "unknown": true
+ },
+ {
+  "name": "getentitybrush",
+  "ret": "%",
+  "params": [
+   "%entity"
+  ]
+ },
+ {
+  "name": "getenv",
+  "ret": "$",
+  "params": [
+   "$env_var"
+  ]
+ },
+ {
+  "name": "getinstance",
+  "unknown": true
+ },
+ {
+  "name": "getkey",
+  "ret": "%",
+  "params": []
+ },
+ {
+  "name": "getsurface",
+  "ret": "%",
+  "params": [
+   "%mesh",
+   "%surface_index"
+  ]
+ },
+ {
+  "name": "getsurfacebrush",
+  "ret": "%",
+  "params": [
+   "%surface"
+  ]
+ },
+ {
+  "name": "gfxdrivername",
+  "ret": "$",
+  "params": [
+   "%driver"
+  ]
+ },
+ {
+  "name": "graphicslevel",
+  "unknown": true
+ },
+ {
+  "name": "handleimage",
+  "ret": "",
+  "params": [
+   "%image",
+   "%x",
+   "%y"
+  ]
+ },
+ {
+  "name": "hideentity",
+  "ret": "",
+  "params": [
+   "%entity"
+  ]
+ },
+ {
+  "name": "hidepointer",
+  "ret": "",
+  "params": []
+ },
+ {
+  "name": "imageheight",
+  "ret": "%",
+  "params": [
+   "%image"
+  ]
+ },
+ {
+  "name": "imagewidth",
+  "ret": "%",
+  "params": [
+   "%image"
+  ]
+ },
+ {
+  "name": "iniclearbuffer",
+  "ret": "",
+  "params": [
+   "$path"
+  ]
+ },
+ {
+  "name": "inigetbufferstring_",
+  "ret": "$",
+  "params": [
+   "$path",
+   "$section",
+   "$key",
+   "$defaultValue"
+  ]
+ },
+ {
+  "name": "inigetfloat_",
+  "ret": "#",
+  "params": [
+   "$path",
+   "$section",
+   "$key",
+   "#defaultValue",
+   "%allowBuffer"
+  ]
+ },
+ {
+  "name": "inigetstring_",
+  "ret": "$",
+  "params": [
+   "$path",
+   "$section",
+   "$key",
+   "$defaultValue",
+   "%allowBuffer"
+  ]
+ },
+ {
+  "name": "inikeyexist_",
+  "ret": "%",
+  "params": [
+   "$path",
+   "$section",
+   "$key",
+   "%allowBuffer"
+  ]
+ },
+ {
+  "name": "inisectionexist_",
+  "ret": "%",
+  "params": [
+   "$path",
+   "$section",
+   "%allowBuffer"
+  ]
+ },
+ {
+  "name": "iniwritebuffer_",
+  "ret": "",
+  "params": [
+   "$path",
+   "%clearPrevious"
+  ]
+ },
+ {
+  "name": "instr",
+  "ret": "%",
+  "params": [
+   "$string",
+   "$find",
+   "%from=1"
+  ]
+ },
+ {
+  "name": "jsonfreedocument",
+  "ret": "",
+  "params": [
+   "%document"
+  ]
+ },
+ {
+  "name": "jsongetarray",
+  "ret": "%",
+  "params": [
+   "%object"
+  ]
+ },
+ {
+  "name": "jsongetarraysize",
+  "ret": "%",
+  "params": [
+   "%array"
+  ]
+ },
+ {
+  "name": "jsongetarrayvalue",
+  "ret": "%",
+  "params": [
+   "%array",
+   "%index"
+  ]
+ },
+ {
+  "name": "jsongetbool",
+  "ret": "%",
+  "params": [
+   "%value"
+  ]
+ },
+ {
+  "name": "jsongetfloat",
+  "ret": "#",
+  "params": [
+   "%value"
+  ]
+ },
+ {
+  "name": "jsongetint",
+  "ret": "%",
+  "params": [
+   "%value"
+  ]
+ },
+ {
+  "name": "jsongetstring",
+  "ret": "$",
+  "params": [
+   "%value"
+  ]
+ },
+ {
+  "name": "jsongetvalue",
+  "ret": "%",
+  "params": [
+   "%object",
+   "$name"
+  ]
+ },
+ {
+  "name": "jsonisarray",
+  "ret": "%",
+  "params": [
+   "%object"
+  ]
+ },
+ {
+  "name": "jsonisfloat",
+  "ret": "%",
+  "params": [
+   "%value"
+  ]
+ },
+ {
+  "name": "jsonisnull",
+  "ret": "%",
+  "params": [
+   "%object"
+  ]
+ },
+ {
+  "name": "jsonisstring",
+  "ret": "%",
+  "params": [
+   "%value"
+  ]
+ },
+ {
+  "name": "jsonparsefromfile",
+  "ret": "%",
+  "params": [
+   "$path"
+  ]
+ },
+ {
+  "name": "left",
+  "ret": "$",
+  "params": [
+   "$string",
+   "%count"
+  ]
+ },
+ {
+  "name": "len",
+  "ret": "%",
+  "params": [
+   "$string"
+  ]
+ },
+ {
+  "name": "loadanimimage",
+  "ret": "%",
+  "params": [
+   "$bmpfile",
+   "%cellwidth",
+   "%cellheight",
+   "%first",
+   "%count"
+  ]
+ },
+ {
+  "name": "loadanimmesh",
+  "ret": "%",
+  "params": [
+   "$file",
+   "%parent=0"
+  ]
+ },
+ {
+  "name": "loadanimtexture",
+  "ret": "%",
+  "params": [
+   "$file",
+   "%flags",
+   "%width",
+   "%height",
+   "%first",
+   "%count"
+  ]
+ },
+ {
+  "name": "loadbrush",
+  "ret": "%",
+  "params": [
+   "$file",
+   "%texture_flags=1",
+   "#u_scale=1",
+   "#v_scale=1"
+  ]
+ },
+ {
+  "name": "loadeffect",
+  "unknown": true
+ },
+ {
+  "name": "loadfont",
+  "ret": "%",
+  "params": [
+   "$fontname",
+   "%height=12",
+   "%bold=0",
+   "%italic=0",
+   "%underlined=0"
+  ]
+ },
+ {
+  "name": "loadimage",
+  "ret": "%",
+  "params": [
+   "$bmpfile"
+  ]
+ },
+ {
+  "name": "loadmesh",
+  "ret": "%",
+  "params": [
+   "$file",
+   "%parent=0"
+  ]
+ },
+ {
+  "name": "loadtexture",
+  "ret": "%",
+  "params": [
+   "$file",
+   "%flags=1"
+  ]
+ },
+ {
+  "name": "lockbuffer",
+  "ret": "",
+  "params": [
+   "%buffer=0"
+  ]
+ },
+ {
+  "name": "lower",
+  "ret": "$",
+  "params": [
+   "$string"
+  ]
+ },
+ {
+  "name": "maskentity",
+  "unknown": true
+ },
+ {
+  "name": "max",
+  "ret": "#",
+  "params": [
+   "#n",
+   "#m"
+  ]
+ },
+ {
+  "name": "memoryaccessviolation",
+  "ret": "",
+  "params": []
+ },
+ {
+  "name": "meshcullbox",
+  "ret": "",
+  "params": [
+   "%mesh",
+   "#x",
+   "#y",
+   "#z",
+   "#width",
+   "#height",
+   "#depth"
+  ]
+ },
+ {
+  "name": "meshdepth",
+  "ret": "#",
+  "params": [
+   "%mesh"
+  ]
+ },
+ {
+  "name": "meshheight",
+  "ret": "#",
+  "params": [
+   "%mesh"
+  ]
+ },
+ {
+  "name": "meshwidth",
+  "ret": "#",
+  "params": [
+   "%mesh"
+  ]
+ },
+ {
+  "name": "meshx",
+  "unknown": true
+ },
+ {
+  "name": "meshy",
+  "unknown": true
+ },
+ {
+  "name": "meshz",
+  "unknown": true
+ },
+ {
+  "name": "mid",
+  "ret": "$",
+  "params": [
+   "$string",
+   "%start",
+   "%count=-1"
+  ]
+ },
+ {
+  "name": "millisecs",
+  "ret": "%",
+  "params": []
+ },
+ {
+  "name": "min",
+  "ret": "#",
+  "params": [
+   "#n",
+   "#m"
+  ]
+ },
+ {
+  "name": "mousedown",
+  "ret": "%",
+  "params": [
+   "%button"
+  ]
+ },
+ {
+  "name": "mousehit",
+  "ret": "%",
+  "params": [
+   "%button"
+  ]
+ },
+ {
+  "name": "mousex",
+  "ret": "%",
+  "params": []
+ },
+ {
+  "name": "mousexspeed",
+  "ret": "%",
+  "params": []
+ },
+ {
+  "name": "mousey",
+  "ret": "%",
+  "params": []
+ },
+ {
+  "name": "mouseyspeed",
+  "ret": "%",
+  "params": []
+ },
+ {
+  "name": "mousezspeed",
+  "ret": "%",
+  "params": []
+ },
+ {
+  "name": "moveentity",
+  "ret": "",
+  "params": [
+   "%entity",
+   "#x",
+   "#y",
+   "#z"
+  ]
+ },
+ {
+  "name": "movemouse",
+  "ret": "",
+  "params": [
+   "%x",
+   "%y"
+  ]
+ },
+ {
+  "name": "nameentity",
+  "ret": "",
+  "params": [
+   "%entity",
+   "$name"
+  ]
+ },
+ {
+  "name": "nextfile",
+  "ret": "$",
+  "params": [
+   "%dir"
+  ]
+ },
+ {
+  "name": "openfile",
+  "ret": "%",
+  "params": [
+   "$filename"
+  ]
+ },
+ {
+  "name": "paintentity",
+  "ret": "",
+  "params": [
+   "%entity",
+   "%brush"
+  ]
+ },
+ {
+  "name": "paintsurface",
+  "ret": "",
+  "params": [
+   "%surface",
+   "%brush"
+  ]
+ },
+ {
+  "name": "peekint",
+  "ret": "%",
+  "params": [
+   "%bank",
+   "%offset"
+  ]
+ },
+ {
+  "name": "pickedx",
+  "ret": "#",
+  "params": []
+ },
+ {
+  "name": "pickedy",
+  "ret": "#",
+  "params": []
+ },
+ {
+  "name": "pickedz",
+  "ret": "#",
+  "params": []
+ },
+ {
+  "name": "pointentity",
+  "ret": "",
+  "params": [
+   "%entity",
+   "%target",
+   "#roll=0"
+  ]
+ },
+ {
+  "name": "pokefloat",
+  "ret": "",
+  "params": [
+   "%bank",
+   "%offset",
+   "#value"
+  ]
+ },
+ {
+  "name": "positionentity",
+  "ret": "",
+  "params": [
+   "%entity",
+   "#x",
+   "#y",
+   "#z",
+   "%global=0"
+  ]
+ },
+ {
+  "name": "positionmesh",
+  "ret": "",
+  "params": [
+   "%mesh",
+   "#x",
+   "#y",
+   "#z"
+  ]
+ },
+ {
+  "name": "rand",
+  "ret": "%",
+  "params": [
+   "%from",
+   "%to=1"
+  ]
+ },
+ {
+  "name": "readbyte",
+  "ret": "%",
+  "params": [
+   "%stream"
+  ]
+ },
+ {
+  "name": "readdir",
+  "ret": "%",
+  "params": [
+   "$dirname"
+  ]
+ },
+ {
+  "name": "readfile",
+  "ret": "%",
+  "params": [
+   "$filename"
+  ]
+ },
+ {
+  "name": "readfloat",
+  "ret": "#",
+  "params": [
+   "%stream"
+  ]
+ },
+ {
+  "name": "readint",
+  "ret": "%",
+  "params": [
+   "%stream"
+  ]
+ },
+ {
+  "name": "readline",
+  "ret": "$",
+  "params": [
+   "%stream"
+  ]
+ },
+ {
+  "name": "readpixelfast",
+  "ret": "%",
+  "params": [
+   "%x",
+   "%y",
+   "%buffer=0"
+  ]
+ },
+ {
+  "name": "readstring",
+  "ret": "$",
+  "params": [
+   "%stream"
+  ]
+ },
+ {
+  "name": "rect",
+  "ret": "",
+  "params": [
+   "%x",
+   "%y",
+   "%width",
+   "%height",
+   "%solid=1"
+  ]
+ },
+ {
+  "name": "replace",
+  "ret": "$",
+  "params": [
+   "$string",
+   "$from",
+   "$to"
+  ]
+ },
+ {
+  "name": "resetentity",
+  "ret": "",
+  "params": [
+   "%entity"
+  ]
+ },
+ {
+  "name": "right",
+  "ret": "$",
+  "params": [
+   "$string",
+   "%count"
+  ]
+ },
+ {
+  "name": "rnd",
+  "ret": "#",
+  "params": [
+   "#from",
+   "#to=0"
+  ]
+ },
+ {
+  "name": "rotateentity",
+  "ret": "",
+  "params": [
+   "%entity",
+   "#pitch",
+   "#yaw",
+   "#roll",
+   "%global=0"
+  ]
+ },
+ {
+  "name": "rotateimage",
+  "ret": "",
+  "params": [
+   "%image",
+   "#angle"
+  ]
+ },
+ {
+  "name": "runtimeerror",
+  "ret": "",
+  "params": [
+   "$message"
+  ]
+ },
+ {
+  "name": "s2imapcontains",
+  "ret": "%",
+  "params": [
+   "%map",
+   "$key"
+  ]
+ },
+ {
+  "name": "s2imapget",
+  "ret": "%",
+  "params": [
+   "%map",
+   "$key"
+  ]
+ },
+ {
+  "name": "s2imapset",
+  "ret": "",
+  "params": [
+   "%map",
+   "$key",
+   "%value"
+  ]
+ },
+ {
+  "name": "scaleentity",
+  "ret": "",
+  "params": [
+   "%entity",
+   "#x_scale",
+   "#y_scale",
+   "#z_scale",
+   "%global=0"
+  ]
+ },
+ {
+  "name": "scalesprite",
+  "ret": "",
+  "params": [
+   "%sprite",
+   "#x_scale",
+   "#y_scale"
+  ]
+ },
+ {
+  "name": "scaletexture",
+  "ret": "",
+  "params": [
+   "%texture",
+   "#u_scale",
+   "#v_scale"
+  ]
+ },
+ {
+  "name": "seedrnd",
+  "ret": "",
+  "params": [
+   "%seed"
+  ]
+ },
+ {
+  "name": "setanimtime",
+  "ret": "",
+  "params": [
+   "%entity",
+   "#time",
+   "%anim_seq=0"
+  ]
+ },
+ {
+  "name": "setbuffer",
+  "ret": "",
+  "params": [
+   "%buffer"
+  ]
+ },
+ {
+  "name": "setcubeface",
+  "ret": "",
+  "params": [
+   "%texture",
+   "%face"
+  ]
+ },
+ {
+  "name": "seterrormsg",
+  "ret": "",
+  "params": [
+   "%pos",
+   "$message"
+  ]
+ },
+ {
+  "name": "showentity",
+  "ret": "",
+  "params": [
+   "%entity"
+  ]
+ },
+ {
+  "name": "showpointer",
+  "ret": "",
+  "params": []
+ },
+ {
+  "name": "sin",
+  "ret": "#",
+  "params": [
+   "#degrees"
+  ]
+ },
+ {
+  "name": "spriteviewmode",
+  "ret": "",
+  "params": [
+   "%sprite",
+   "%view_mode"
+  ]
+ },
+ {
+  "name": "sqr",
+  "ret": "#",
+  "params": [
+   "#float"
+  ]
+ },
+ {
+  "name": "systemproperty",
+  "ret": "$",
+  "params": [
+   "$property"
+  ]
+ },
+ {
+  "name": "tan",
+  "ret": "#",
+  "params": [
+   "#degrees"
+  ]
+ },
+ {
+  "name": "text",
+  "ret": "",
+  "params": [
+   "%x",
+   "%y",
+   "$text",
+   "%xPos=0",
+   "%yPos=0"
+  ]
+ },
+ {
+  "name": "textureblend",
+  "ret": "",
+  "params": [
+   "%texture",
+   "%blend"
+  ]
+ },
+ {
+  "name": "texturebuffer",
+  "ret": "%",
+  "params": [
+   "%texture",
+   "%frame=0"
+  ]
+ },
+ {
+  "name": "texturecoords",
+  "ret": "",
+  "params": [
+   "%texture",
+   "%coords"
+  ]
+ },
+ {
+  "name": "textureheight",
+  "ret": "%",
+  "params": [
+   "%texture"
+  ]
+ },
+ {
+  "name": "texturename",
+  "ret": "$",
+  "params": [
+   "%texture"
+  ]
+ },
+ {
+  "name": "texturewidth",
+  "ret": "%",
+  "params": [
+   "%texture"
+  ]
+ },
+ {
+  "name": "tformedx",
+  "ret": "#",
+  "params": []
+ },
+ {
+  "name": "tformedy",
+  "ret": "#",
+  "params": []
+ },
+ {
+  "name": "tformedz",
+  "ret": "#",
+  "params": []
+ },
+ {
+  "name": "tformpoint",
+  "ret": "",
+  "params": [
+   "#x",
+   "#y",
+   "#z",
+   "%source_entity",
+   "%dest_entity"
+  ]
+ },
+ {
+  "name": "tformvector",
+  "ret": "",
+  "params": [
+   "#x",
+   "#y",
+   "#z",
+   "%source_entity",
+   "%dest_entity"
+  ]
+ },
+ {
+  "name": "totalphys",
+  "ret": "%",
+  "params": []
+ },
+ {
+  "name": "trim",
+  "ret": "$",
+  "params": [
+   "$string"
+  ]
+ },
+ {
+  "name": "turnentity",
+  "ret": "",
+  "params": [
+   "%entity",
+   "#pitch",
+   "#yaw",
+   "#roll",
+   "%global=0"
+  ]
+ },
+ {
+  "name": "unlockbuffer",
+  "ret": "",
+  "params": [
+   "%buffer=0"
+  ]
+ },
+ {
+  "name": "updatenormals",
+  "ret": "",
+  "params": [
+   "%mesh"
+  ]
+ },
+ {
+  "name": "updateworld",
+  "ret": "",
+  "params": [
+   "#elapsed_time=1"
+  ]
+ },
+ {
+  "name": "upper",
+  "ret": "$",
+  "params": [
+   "$string"
+  ]
+ },
+ {
+  "name": "vertexcolor",
+  "ret": "",
+  "params": [
+   "%surface",
+   "%index",
+   "#red",
+   "#green",
+   "#blue",
+   "#alpha=1"
+  ]
+ },
+ {
+  "name": "vertexcoords",
+  "ret": "",
+  "params": [
+   "%surface",
+   "%index",
+   "#x",
+   "#y",
+   "#z"
+  ]
+ },
+ {
+  "name": "vertextexcoords",
+  "ret": "",
+  "params": [
+   "%surface",
+   "%index",
+   "#u",
+   "#v",
+   "#w=1",
+   "%coord_set=0"
+  ]
+ },
+ {
+  "name": "vertexx",
+  "ret": "#",
+  "params": [
+   "%surface",
+   "%index"
+  ]
+ },
+ {
+  "name": "vertexz",
+  "ret": "#",
+  "params": [
+   "%surface",
+   "%index"
+  ]
+ }
+]

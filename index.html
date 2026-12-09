@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0c0b">
+  <title>Facility map by seed · SCP:CB Ultimate Edition Reborn v2.2 Beta</title>
+  <meta name="description" content="Type a seed and see the facility SCP: Containment Breach Ultimate Edition Reborn v2.2 Beta will generate: every room, where the White Key is, and SCP-106's timer.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230b0c0b'/%3E%3Cpath d='M3 13V8h5V3h5' fill='none' stroke='%238fe3a0' stroke-width='2'/%3E%3Crect x='6' y='6' width='4' height='4' fill='%238fe3a0'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="app/style.css">
+  <script type="module" src="app/app.js"></script>
+</head>
+<body>
+  <div class="hazard" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <p class="eyebrow"><span>SCP: Containment Breach</span><span>Ultimate Edition Reborn</span><span class="ver">v2.2 Beta</span></p>
+      <h1>Facility map <span class="h1-by">by seed</span></h1>
+      <p class="lede">Type the seed you'll use in the game. You get the whole facility before you start: every room, where the White Key is, the door codes and when SCP-106 first comes for you. It only works for <strong>v2.2 Beta</strong>; other versions build different maps from the same seed.</p>
+
+      <form id="seed-form" class="prompt" autocomplete="off">
+        <label for="seed" class="prompt-label">Seed<span aria-hidden="true">&gt;</span></label>
+        <input id="seed" name="seed" type="text" maxlength="15" spellcheck="false" autocapitalize="off" autocorrect="off" required aria-describedby="seed-hint">
+        <button type="submit" class="key key-primary">Generate</button>
+        <button type="button" id="random-seed" class="key">Random</button>
+      </form>
+      <p id="seed-hint" class="prompt-hint">Case matters · 15 characters max, same as the game's seed box</p>
+
+      <details class="settings" id="settings">
+        <summary><span class="settings-title">Game settings</span> <span class="settings-summary" id="settings-summary"></span></summary>
+        <div class="settings-body">
+          <fieldset>
+            <legend>Difficulty</legend>
+            <select id="set-difficulty" aria-describedby="diff-note">
+              <option value="safe">Safe</option>
+              <option value="euclid">Euclid</option>
+              <option value="keter">Keter</option>
+              <option value="apollyon">Apollyon</option>
+              <option value="esoteric">Esoteric</option>
+            </select>
+            <div id="esoteric-opts" class="sub-opts" hidden>
+              <label>Other factors
+                <select id="set-otherfactors">
+                  <option value="0">Easy</option>
+                  <option value="1">Normal</option>
+                  <option value="2">Hard</option>
+                  <option value="3">Extreme</option>
+                </select>
+              </label>
+              <label class="check"><input type="checkbox" id="set-aggressive"> Aggressive NPCs</label>
+            </div>
+            <p class="fine" id="diff-note">Doesn't change the rooms. It changes battery types, some events and how fast SCP-106's timer runs.</p>
+          </fieldset>
+          <fieldset>
+            <legend>New game</legend>
+            <label class="check"><input type="checkbox" id="set-intro"> Intro</label>
+            <label class="check"><input type="checkbox" id="set-debug"> Debug Mode <span class="muted">(options.ini)</span></label>
+            <p class="fine">The intro adds the intro area and shifts SCP-106's timer. Debug Mode changes every random room.</p>
+          </fieldset>
+          <fieldset>
+            <legend>Your profile</legend>
+            <label class="check"><input type="checkbox" id="set-keter"> Keter achievement</label>
+            <label class="check"><input type="checkbox" id="set-apollyon"> Apollyon achievement</label>
+            <label class="check"><input type="checkbox" id="set-snav"> S-NAV Ultimate unlocked</label>
+            <label class="check"><input type="checkbox" id="set-ereader"> E-Reader Ultimate unlocked</label>
+            <p class="fine">Each one adds something to SCP-173's chamber, which changes every random room after it. The game keeps them in <code>%AppData%\scpcb-ue\Data\Does the Black Moon howl.cb</code>.</p>
+          </fieldset>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" hidden>
+    <section class="record wrap" aria-labelledby="record-title">
+      <div class="record-head">
+        <div>
+          <p class="label" id="record-title">Facility record</p>
+          <p class="record-seed"><span class="q">“</span><span id="seed-out"></span><span class="q">”</span></p>
+          <p class="record-meta">
+            <span>Seed no. <b id="seed-number" class="data"></b></span>
+            <span><b id="count-rooms" class="data"></b> rooms</span>
+            <span><b id="count-hand" class="data"></b> hand-placed</span>
+            <span><b id="count-random" class="data"></b> random</span>
+            <span class="muted" id="settings-line"></span>
+          </p>
+        </div>
+        <p class="stamp" title="Every room predicted for these seeds matched the game's save files exactly.">Checked against<br>10 game saves</p>
+      </div>
+      <div id="notices" class="notices" role="status"></div>
+    </section>
+
+    <section class="board wrap">
+      <div class="nav-col">
+        <div class="nav-unit">
+          <div class="nav-bar">
+            <span class="nav-title">Nav · facility grid</span>
+            <span class="nav-ctl">
+              <span class="busy" id="busy" hidden>Computing</span>
+              <button type="button" id="zoom" class="key key-small">Zoom in</button>
+            </span>
+          </div>
+          <div class="screen-scroll" id="screen-scroll">
+            <div class="screen">
+              <svg id="map" role="group" aria-label="Facility map. Use the arrow keys to move between rooms."></svg>
+            </div>
+          </div>
+          <ul class="legend" aria-label="Legend">
+            <li><i class="lg lg-room"></i>Hand-placed</li>
+            <li><i class="lg lg-random"></i>Random</li>
+            <li><i class="lg lg-tesla"></i>Tesla gate</li>
+            <li><i class="lg lg-cp"></i>Checkpoint</li>
+            <li><i class="lg lg-exit"></i>Gate</li>
+            <li><i class="lg lg-key"></i>White Key</li>
+            <li><i class="lg lg-start"></i>Start</li>
+          </ul>
+        </div>
+        <p class="fine">Drawn the same way round as the game's Debug Mode map: Entrance Zone at the top, SCP-173's chamber at the bottom, x counting right to left.</p>
+      </div>
+
+      <div class="side-col">
+        <article class="file" id="room-file" aria-live="polite"></article>
+
+        <section class="ledger" aria-label="Seed facts">
+          <div class="ledger-row">
+            <p class="label">White Key</p>
+            <div id="white-key"></div>
+          </div>
+          <div class="ledger-row">
+            <p class="label">SCP-106</p>
+            <div id="timer106"></div>
+          </div>
+          <div class="ledger-row">
+            <p class="label">SCP-005</p>
+            <p class="ledger-val" id="scp005"></p>
+          </div>
+          <div class="ledger-row">
+            <p class="label">Door codes</p>
+            <ul class="keypads" id="codes"></ul>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="index wrap" aria-labelledby="index-title">
+      <div class="section-head">
+        <h2 id="index-title">Room index</h2>
+        <p class="section-note">Search room names, items and events, for example <i>key card</i>, <i>tesla</i> or <i>914</i>. Matches light up on the map. In the game, open the console and paste a command; <code>teleport</code> goes to the first room with that name.</p>
+      </div>
+      <div class="search">
+        <label for="search" class="label">Find</label>
+        <input id="search" type="search" placeholder="room, item or event" spellcheck="false" autocomplete="off">
+        <span id="search-count" class="search-count" aria-live="polite"></span>
+      </div>
+      <div id="room-index"></div>
+    </section>
+
+    <section class="limits wrap" aria-labelledby="limits-title">
+      <div class="section-head">
+        <h2 id="limits-title">What this can't tell you</h2>
+      </div>
+      <ol class="limits-list">
+        <li><b>What happens once you start playing.</b> The page lists each room's events, but whether an event triggers, and where SCP-173, SCP-106 or other NPCs go, depends on what you do.</li>
+        <li><b>Items made during play</b>, such as SCP-914 outputs or documents that events create, and items knocked around by physics.</li>
+        <li><b>Custom maps</b> from the Map Creator. Those don't use seeds.</li>
+        <li><b>Other game versions.</b> Everything here is checked against v2.2 Beta only.</li>
+      </ol>
+      <p class="fine">How it works: the page runs the game's own map-building code, translated from its BlitzBasic source, with the same random number generator and arithmetic. It doesn't guess. Every room it predicted for ten real game saves matched exactly.</p>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="wrap colophon-inner">
+      <p>Ported from the game's BlitzBasic source, <a href="https://github.com/Jabka666/scpcb-ue-my/tree/v2.2_Beta">Jabka666/scpcb-ue-my at v2.2_Beta</a>. Layout cross-checked against <a href="https://github.com/NTF307/seed">NTF307/seed</a>. Idea from <a href="https://sooslick.art/scpcbmap/">sooslick's map viewer</a> for the original game.</p>
+      <p>SCP: Containment Breach and Ultimate Edition Reborn are licensed under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, and so is this page. Based on the SCP Foundation. Full credits in the <a href="README.md">README</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>
